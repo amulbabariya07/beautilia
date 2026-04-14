@@ -1,0 +1,506 @@
+
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/haydro body wash/pdf24_converted (1)-images-5.jpg" width="370" height="450" alt="Hyaluronic Acid body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/haydro body wash/pdf24_converted (1)-images-8.jpg" width="370" height="450" alt="Hyaluronic Acid body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/haydro body wash/pdf24_converted (1)-images-6.jpg" width="370" height="450" alt="Hyaluronic Acid body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/haydro body wash/pdf24_converted (1)-images-9.jpg" width="370" height="450" alt="Hyaluronic Acid body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/haydro body wash/pdf24_converted (1)-images-7.jpg" width="370" height="450" alt="Hyaluronic Acid body wash">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">Hyaluronic Acid body wash</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹285</span>
+                                        <span class="price-old">₹342</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel body wash/ChatGPT Image Apr 9, 2026, 09_56_36 AM.png" width="370" height="450" alt="Tea Tree body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel body wash/pdf24_converted (1)-images-0.jpg" width="370" height="450" alt="Tea Tree body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel body wash/pdf24_converted (1)-images-1.jpg" width="370" height="450" alt="Tea Tree body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel body wash/pdf24_converted (1)-images-2.jpg" width="370" height="450" alt="Tea Tree body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel body wash/pdf24_converted (1)-images-3.jpg" width="370" height="450" alt="Tea Tree body wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel body wash/pdf24_converted (1)-images-4.jpg" width="370" height="450" alt="Tea Tree body wash">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">Tea Tree body wash</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹279</span>
+                                        <span class="price-old">₹334</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel fash wash/pdf24_converted (1)-images-10.jpg" width="370" height="450" alt="Vitamin C Face Wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel fash wash/pdf24_converted (1)-images-11.jpg" width="370" height="450" alt="Vitamin C Face Wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel fash wash/pdf24_converted (1)-images-12.jpg" width="370" height="450" alt="Vitamin C Face Wash">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">Vitamin C Face Wash</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹249</span>
+                                        <span class="price-old">₹298</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel fash wash/ChatGPT Image Apr 9, 2026, 10_11_46 AM.png" width="370" height="450" alt="Tea Tree Face Wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel fash wash/pdf24_converted (1)-images-13.jpg" width="370" height="450" alt="Tea Tree Face Wash">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/teel fash wash/pdf24_converted (1)-images-14.jpg" width="370" height="450" alt="Tea Tree Face Wash">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">Tea Tree Face Wash</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹249</span>
+                                        <span class="price-old">₹298</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/SUN screen ph50/pdf24_converted (1)-images-20.jpg" width="370" height="450" alt="SPF 50 PA++++ Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/SUN screen ph50/pdf24_converted (1)-images-23.jpg" width="370" height="450" alt="SPF 50 PA++++ Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/SUN screen ph50/pdf24_converted (1)-images-21.jpg" width="370" height="450" alt="SPF 50 PA++++ Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/SUN screen ph50/pdf24_converted (1)-images-24.jpg" width="370" height="450" alt="SPF 50 PA++++ Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/SUN screen ph50/pdf24_converted (1)-images-22.jpg" width="370" height="450" alt="SPF 50 PA++++ Sun Screen">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">SPF 50 PA++++ Sun Screen</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹335</span>
+                                        <span class="price-old">₹402</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/ChatGPT Image Apr 9, 2026, 10_13_30 AM.png" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/ChatGPT Image Apr 9, 2026, 10_13_40 AM.png" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/ChatGPT Image Apr 9, 2026, 10_13_46 AM.png" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/pdf24_converted (1)-images-25.jpg" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/pdf24_converted (1)-images-26.jpg" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/pdf24_converted (1)-images-27.jpg" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/pdf24_converted (1)-images-28.jpg" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/sun screen/pdf24_converted (1)-images-29.jpg" width="370" height="450" alt="SPF50 Sun Screen">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">SPF50 Sun Screen</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹325</span>
+                                        <span class="price-old">₹390</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/rice SERUM/pdf24_converted (1)-images-36.jpg" width="370" height="450" alt="Rice Water & Niacinamide Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/rice SERUM/pdf24_converted (1)-images-39.jpg" width="370" height="450" alt="Rice Water & Niacinamide Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/rice SERUM/pdf24_converted (1)-images-37.jpg" width="370" height="450" alt="Rice Water & Niacinamide Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/rice SERUM/pdf24_converted (1)-images-40.jpg" width="370" height="450" alt="Rice Water & Niacinamide Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/rice SERUM/pdf24_converted (1)-images-38.jpg" width="370" height="450" alt="Rice Water & Niacinamide Serum">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">Rice Water & Niacinamide Serum</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹325</span>
+                                        <span class="price-old">₹390</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
+                        <div class="col-6 col-lg-3 mb-4 mb-sm-9">
+                            <!--== Start Product Item ==-->
+                            <div class="product-item">
+                                <div class="product-thumb">
+                                    <div class="swiper product-thumb-slider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/ChatGPT Image Apr 9, 2026, 10_08_31 AM.png" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/ChatGPT Image Apr 9, 2026, 10_08_37 AM.png" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/ChatGPT Image Apr 9, 2026, 10_08_40 AM.png" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/ChatGPT Image Apr 9, 2026, 10_08_44 AM.png" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/pdf24_converted (1)-images-30.jpg" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/pdf24_converted (1)-images-31.jpg" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/pdf24_converted (1)-images-32.jpg" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/pdf24_converted (1)-images-33.jpg" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/pdf24_converted (1)-images-34.jpg" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <a class="d-block" href="pages/product-details.html">
+                                                    <img src="assets/images/products_images/serum/pdf24_converted (1)-images-35.jpg" width="370" height="450" alt="Anti-Aging Retinol Night Serum">
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                    <span class="flag-new">new</span>
+                                    <div class="product-action">
+                                        <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                        <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                        <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-rating">
+                                        <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                        <div class="reviews">1,250 reviews</div>
+                                    </div>
+                                    <h4 class="title"><a href="pages/product-details.html">Anti-Aging Retinol Night Serum</a></h4>
+                                    <div class="prices">
+                                        <span class="price">₹362</span>
+                                        <span class="price-old">₹434</span>
+                                    </div>
+                                </div>
+                                <div class="product-action-bottom">
+                                    <button type="button" class="product-action-btn action-btn-quick-view" data-bs-toggle="modal" data-bs-target="#action-QuickViewModal"><i class="fa fa-expand"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-wishlist" data-bs-toggle="modal" data-bs-target="#action-WishlistModal"><i class="fa fa-heart-o"></i></button>
+                                    <button type="button" class="product-action-btn action-btn-cart" data-bs-toggle="modal" data-bs-target="#action-CartAddModal"><span>Add to cart</span></button>
+                                </div>
+                            </div>
+                            <!--== End Product Item ==-->
+                        </div>
